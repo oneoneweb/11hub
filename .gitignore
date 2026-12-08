@@ -1,0 +1,9 @@
+# Never commit personal vaults, even when encrypted.
+11hub-data*.json
+*.vault.json
+*.vault
+/data/
+/backups/
+/11hub/
+__pycache__/
+.DS_Store
